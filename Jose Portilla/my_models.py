@@ -1,18 +1,8 @@
 import torch
-import torch.nn as nn
+from torch import nn
 import torch.nn.functional as F
 from torchvision import models
 from linear_size import linear_size_inputsize
-
-# print(
-#     linear_size_inputsize(
-#         (224, 224),
-#         kernel_size=(3, 2, 3, 2),
-#         stride_size=(1, 2, 1, 2),
-#         padding_size=(0, 0, 0, 0),
-#     )
-# )
-
 
 class ConvolutionaNetwork_CATS_DOGS(nn.Module):
     def __init__(

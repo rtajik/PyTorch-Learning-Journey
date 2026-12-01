@@ -47,25 +47,25 @@ def linear_size_inputsize(input_size, kernel_size, stride_size, padding_size):
         szsx = cal_change_size(
             szsx,
             kernel_size[cal]
-            if not isinstance(kernel_size[cal], int)
+            if isinstance(kernel_size[cal], int)
             else kernel_size[cal][0],
             stride_size[cal]
-            if not isinstance(stride_size[cal], int)
+            if isinstance(stride_size[cal], int)
             else stride_size[cal][0],
             padding_size[cal]
-            if not isinstance(padding_size[cal], int)
+            if isinstance(padding_size[cal], int)
             else padding_size[cal][0],
         )
         szsy = cal_change_size(
             szsy,
             kernel_size[cal]
-            if not isinstance(kernel_size[cal], int)
+            if isinstance(kernel_size[cal], int)
             else kernel_size[cal][1],
             stride_size[cal]
-            if not isinstance(stride_size[cal], int)
+            if isinstance(stride_size[cal], int)
             else stride_size[cal][1],
             padding_size[cal]
-            if not isinstance(padding_size[cal], int)
+            if isinstance(padding_size[cal], int)
             else padding_size[cal][1],
             # kernel_size[cal][1 if len(kernel_size[cal]) == 2 else 0],
             # stride_size[cal][1 if len(stride_size[cal]) == 2 else 0],
