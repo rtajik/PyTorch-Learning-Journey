@@ -1,0 +1,5 @@
+{
+    "python.analysis.extraPaths": [
+        "L:/0-Processing/2-PyTorch/PyTorch/my_libs/my_modules_project"
+    ]
+}
