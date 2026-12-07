@@ -79,24 +79,24 @@ Overall, it is a suitable resource for learners who already have some familiarit
 
 **Instructor:** Daniel Bourke
 
-The next step in this learning journey is the Zero to Mastery PyTorch course by Daniel Bourke.
+Our next step in this learning journey is the Zero to Mastery PyTorch course by Daniel Bourke.
 
 The first complete pass through the course has been finished. We are now working through the second pass, focusing on deeper conceptual understanding, independent implementations, coding practice, and experimentation.
 
 **📊 Learning Progress — First Pass**
 
-[image](https://img.shields.io/badge/Progress-12%2F12%20Sections%20(100%25)-success?style=for-the-badge)
+**12 / 12 Sections — 100% Completed**
 
-`████████████` **12 / 12 Sections — 100%**
+`████████████` **First Pass Completed**
 
 The first pass through the entire course is complete. This pass provided an overall understanding of the course structure, core concepts, and practical workflows.
 
 **📊 Learning Progress — Second Pass**
 
-[image](https://img.shields.io/badge/STATUS-IN%20PROGRESS-blue?style=for-the-badge)
+**Current Progress: Section 2 — PyTorch Fundamentals**
 
-- **Section 1 — Introduction:** Completed
-- **Section 2 — PyTorch Fundamentals:** In Progress
+- Section 1 — Introduction: Completed
+- Section 2 — PyTorch Fundamentals: In Progress
 
 We are currently working through the PyTorch Fundamentals section, revisiting the foundations in greater depth and implementing concepts through hands-on coding.
 
