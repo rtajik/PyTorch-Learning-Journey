@@ -67,27 +67,53 @@ Overall, it is a suitable resource for learners who already have some familiarit
 
 ### 02. PyTorch for Deep Learning — Zero to Mastery (ZTM)
 
-<p>
+<p>   
   <img src="https://img.shields.io/badge/STATUS-IN%20PROGRESS-blue?style=for-the-badge" />
   <img src="https://img.shields.io/badge/INSTRUCTOR-Daniel%20Bourke-6C63FF?style=flat-square" />
-  <img src="https://img.shields.io/badge/PROVIDER-Zero%20to%20Mastery-6C63FF?style=flat-square" />
+  <img src="https://img.shields.io/badge/PROVIDER-Zero%20to%20Mastery-6C63FF?style=flat-square" /> 
 </p>
 
 **Instructor:** Daniel Bourke
 
-Our next step is the Zero to Mastery PyTorch course by Daniel Bourke.
+Our next step in this learning journey is the Zero to Mastery PyTorch course by Daniel Bourke.
 
-This course is being used to strengthen theoretical understanding, improve practical coding skills, and explore more advanced PyTorch workflows through hands-on implementations.
+The first complete pass through the course has been finished. We are now working through the second pass, focusing on deeper conceptual understanding, independent implementations, coding practice, and experimentation.
 
 **📊 Learning Progress — First Pass**
 
 <p>
-  <img src="https://img.shields.io/badge/Progress-5%2F12%20Sections%20(42%25)-blue?style=for-the-badge" />
+  &#x20; <img src="https://img.shields.io/badge/PROGRESS-12%2F12%20Sections%20(100%25)-success?style=for-the-badge" />
+  &#x20; <img src="https://img.shields.io/badge/STATUS-COMPLETED-success?style=flat-square" />
 </p>
 
-`█████░░░░░░░` **5 / 12 Sections — 42%**
+`████████████` **12 / 12 Sections — 100%**
 
-We are currently working through the course and have reached Section 5 out of approximately 12 sections.
+The first pass through the entire course is complete. This pass provided an overall understanding of the course structure, core concepts, and practical workflows.
+
+**📊 Learning Progress — Second Pass**
+
+<p>
+&#x20; <img src="https://img.shields.io/badge/STATUS-IN%20PROGRESS-blue?style=for-the-badge]" />
+&#x20; <img src="https://img.shields.io/badge/CURRENT-SECTION%202-6C63FF?style=flat-square]" />
+</p>
+
+- **Section 1 — Introduction:** Completed
+- **Section 2 — PyTorch Fundamentals:** In Progress
+
+We are currently working through the PyTorch Fundamentals section, revisiting the foundations in greater depth and implementing concepts through hands-on coding.
+
+**📖 Current Focus — PyTorch Fundamentals**
+
+Topics currently being explored include:
+
+- Tensor Operations and Manipulation
+- Matrix Multiplication
+- Determinants and Matrix Operations
+- Tensor Data Types (`dtype`)
+- Understanding Tensor Properties and Behavior
+- Practical Tensor Manipulation and Implementation
+
+The focus is on understanding not only how PyTorch operations work, but also why they work and how to implement them independently.
 
 **📖 My Learning Approach**
 
@@ -95,7 +121,7 @@ The learning process is not limited to a single pass.
 
 Each course is studied multiple times (typically 3–4 passes) to reinforce concepts, improve understanding, revisit challenging topics, and gain confidence in practical implementation.
 
-For this reason, the progress indicator above tracks **only the first pass** through the course, rather than overall mastery or completion of the entire learning process.
+The first pass focuses on building an overall understanding of the course, while subsequent passes emphasize deeper learning, coding practice, experimentation, and independent implementation.
 
 **🎯 Learning Goals**
 
@@ -107,65 +133,4 @@ For this reason, the progress indicator above tracks **only the first pass** thr
 - Build practical Deep Learning projects.
 - Improve the ability to develop, train, and evaluate neural networks independently.
 
-*Progress will be updated as the first pass continues.*
-
----
-
-## 🚀 Learning Philosophy
-
-**Learn → Implement → Review → Master**
-
-The goal is not simply to finish courses, but to understand the concepts, reproduce implementations, experiment with the code, and gradually develop independent problem-solving skills.
-
-Every learning resource is an opportunity to strengthen both theoretical knowledge and practical implementation skills.
-
----
-
-## 🛠️ Technologies & Tools
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=plotly&logoColor=white" />
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
-</p>
-
----
-
-## 📂 Repository Structure
-
-```text
-PyTorch/
-│
-├── Jose-Portilla/
-│   ├── README.md
-│   ├── ANN/
-│   ├── CNN/
-│   ├── MNIST/
-│   ├── CIFAR10/
-│   └── Custom-Dataset/
-│
-├── Zero-to-Mastery/
-│   ├── README.md
-│   ├── Fundamentals/
-│   ├── Workflow/
-│   ├── Classification/
-│   └── Projects/
-│
-├── Projects/
-│   ├── Project-01/
-│   ├── Project-02/
-│   └── ...
-│
-└── README.md
-```
-
-*The repository structure will evolve as new courses, exercises, implementations, and projects are added.*
-
----
-
-<p align="center">
-  <b>🚀 Learn • Code • Experiment • Build</b><br>
-  <i>Every concept becomes clearer through implementation.</i>
-</p>
+*Progress will be updated as the second pass continues.*
