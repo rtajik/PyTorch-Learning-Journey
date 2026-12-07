@@ -67,15 +67,7 @@ Overall, it is a suitable resource for learners who already have some familiarit
 
 ### 02. PyTorch for Deep Learning — Zero to Mastery (ZTM)
 
-<p>
-  <img src="https://img.shields.io/badge/STATUS-IN%20PROGRESS-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/INSTRUCTOR-Daniel%20Bourke-6C63FF?style=flat-square" />
-  <img src="https://img.shields.io/badge/PROVIDER-Zero%20to%20Mastery-6C63FF?style=flat-square" />
-</p>
-
-### 02. PyTorch for Deep Learning — Zero to Mastery (ZTM)
-
-[image](https://camo.githubusercontent.com/d2f9d2a3c406cd250b211aa2a49e721f72e94e6c1b2306fd3136a199706e2b61/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f5354415455532d494e25323050524f47524553532d626c75653f7374796c653d666f722d7468652d6261646765) [image](https://camo.githubusercontent.com/9067b476b6da3bf8c1d238aa58477a7405adfa628e6b1c6e0483e4b673b28da7/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f494e5354525543544f522d44616e69656c253230426f75726b652d3643363346463f7374796c653d666c61742d737175617265) [image](https://camo.githubusercontent.com/1e4a2e251b95c4d2befbb6f3d0926b9ccd9c9a890cdbbc6b969a60c881dac37b/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f50524f56494445522d5a65726f253230746f2532304d6173746572792d3643363346463f7374796c653d666c61742d737175617265)
+\<p>   \<img src="[https://img.shields.io/badge/STATUS-IN%20PROGRESS-blue?style=for-the-badge](https://img.shields.io/badge/STATUS-IN%20PROGRESS-blue?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/INSTRUCTOR-Daniel%20Bourke-6C63FF?style=flat-square](https://img.shields.io/badge/INSTRUCTOR-Daniel%20Bourke-6C63FF?style=flat-square)" />   \<img src="[https://img.shields.io/badge/PROVIDER-Zero%20to%20Mastery-6C63FF?style=flat-square](https://img.shields.io/badge/PROVIDER-Zero%20to%20Mastery-6C63FF?style=flat-square)" /> \</p>
 
 **Instructor:** Daniel Bourke
 
@@ -85,18 +77,24 @@ The first complete pass through the course has been finished. We are now working
 
 **📊 Learning Progress — First Pass**
 
-**12 / 12 Sections — 100% Completed**
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/PROGRESS-12%2F12%20Sections%20(100%25)-success?style=for-the-badge](https://img.shields.io/badge/PROGRESS-12%2F12%20Sections%20\(100%25\)-success?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/STATUS-COMPLETED-success?style=flat-square](https://img.shields.io/badge/STATUS-COMPLETED-success?style=flat-square)" />
+\</p>
 
-`████████████` **First Pass Completed**
+`████████████` **12 / 12 Sections — 100%**
 
 The first pass through the entire course is complete. This pass provided an overall understanding of the course structure, core concepts, and practical workflows.
 
 **📊 Learning Progress — Second Pass**
 
-**Current Progress: Section 2 — PyTorch Fundamentals**
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/STATUS-IN%20PROGRESS-blue?style=for-the-badge](https://img.shields.io/badge/STATUS-IN%20PROGRESS-blue?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/CURRENT-SECTION%202-6C63FF?style=flat-square](https://img.shields.io/badge/CURRENT-SECTION%202-6C63FF?style=flat-square)" />
+\</p>
 
-- Section 1 — Introduction: Completed
-- Section 2 — PyTorch Fundamentals: In Progress
+- **Section 1 — Introduction:** Completed
+- **Section 2 — PyTorch Fundamentals:** In Progress
 
 We are currently working through the PyTorch Fundamentals section, revisiting the foundations in greater depth and implementing concepts through hands-on coding.
 
