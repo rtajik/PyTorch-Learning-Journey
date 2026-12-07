@@ -82,8 +82,8 @@ The first complete pass through the course has been finished. We are now working
 **📊 Learning Progress — First Pass**
 
 \<p>
-&#x20; \<img src="[https://img.shields.io/badge/PROGRESS-12%2F12%20Sections%20(100%25)-success?style=for-the-badge](https://img.shields.io/badge/PROGRESS-12%2F12%20Sections%20\(100%25\)-success?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/STATUS-COMPLETED-success?style=flat-square](https://img.shields.io/badge/STATUS-COMPLETED-success?style=flat-square)" />
+  &#x20; <img src="https://img.shields.io/badge/PROGRESS-12%2F12%20Sections%20(100%25)-success?style=for-the-badge" />
+  &#x20; <img src="https://img.shields.io/badge/STATUS-COMPLETED-success?style=flat-square" />
 \</p>
 
 `████████████` **12 / 12 Sections — 100%**
@@ -93,8 +93,8 @@ The first pass through the entire course is complete. This pass provided an over
 **📊 Learning Progress — Second Pass**
 
 \<p>
-&#x20; \<img src="[https://img.shields.io/badge/STATUS-IN%20PROGRESS-blue?style=for-the-badge](https://img.shields.io/badge/STATUS-IN%20PROGRESS-blue?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/CURRENT-SECTION%202-6C63FF?style=flat-square](https://img.shields.io/badge/CURRENT-SECTION%202-6C63FF?style=flat-square)" />
+&#x20; <img src="https://img.shields.io/badge/STATUS-IN%20PROGRESS-blue?style=for-the-badge]" />
+&#x20; <img src="https://img.shields.io/badge/CURRENT-SECTION%202-6C63FF?style=flat-square]" />
 \</p>
 
 - **Section 1 — Introduction:** Completed
