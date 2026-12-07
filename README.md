@@ -68,9 +68,10 @@ Overall, it is a suitable resource for learners who already have some familiarit
 ### 02. PyTorch for Deep Learning — Zero to Mastery (ZTM)
 
 <p>   
-  <img src="[https://img.shields.io/badge/STATUS-IN%20PROGRESS-blue?style=for-the-badge](https://img.shields.io/badge/STATUS-IN%20PROGRESS-blue?style=for-the-badge)" />
-  <img src="[https://img.shields.io/badge/INSTRUCTOR-Daniel%20Bourke-6C63FF?style=flat-square](https://img.shields.io/badge/INSTRUCTOR-Daniel%20Bourke-6C63FF?style=flat-square)" />
-  <img src="[https://img.shields.io/badge/PROVIDER-Zero%20to%20Mastery-6C63FF?style=flat-square](https://img.shields.io/badge/PROVIDER-Zero%20to%20Mastery-6C63FF?style=flat-square)" /> </p>
+  <img src="https://img.shields.io/badge/STATUS-IN%20PROGRESS-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/INSTRUCTOR-Daniel%20Bourke-6C63FF?style=flat-square" />
+  <img src="https://img.shields.io/badge/PROVIDER-Zero%20to%20Mastery-6C63FF?style=flat-square" /> 
+</p>
 
 **Instructor:** Daniel Bourke
 
