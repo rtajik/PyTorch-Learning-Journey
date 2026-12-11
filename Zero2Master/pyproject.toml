@@ -1,0 +1,29 @@
+
+[tool.ruff]
+
+line-length = 88
+indent-width = 4
+target-version = "py312"
+
+[tool.ruff.lint]
+
+select = [
+    "E",    # pycodestyle errors
+    "F",    # Pyflakes
+    "I",    # Import sorting
+    "B",    # flake8-bugbear
+    "UP",   # pyupgrade
+]
+
+# Never automatically remove these imports
+unfixable = [
+    "F401",
+    "F811",
+]
+
+[tool.ruff.format]
+
+quote-style = "double"
+indent-style = "space"
+skip-magic-trailing-comma = false
+line-ending = "auto"
