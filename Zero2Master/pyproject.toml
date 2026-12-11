@@ -15,12 +15,6 @@ select = [
     "UP",   # pyupgrade
 ]
 
-# Never automatically remove these imports
-unfixable = [
-    "F401",
-    "F811",
-]
-
 [tool.ruff.format]
 
 quote-style = "double"
