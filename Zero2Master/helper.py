@@ -30,7 +30,9 @@ def plot_preds(
     plt.legend(prop={"size": 14})
 
 
-def plot_param(param_seq, model, weight, bias, epoch, par_add=True, par_plot=False):
+def plot_param(
+    param_seq, model, weight=None, bias=None, epochs=None, par_add=True, par_plot=False
+):
     """
     Plot Weight and Bias for linear regression in training loop
     """
@@ -39,29 +41,57 @@ def plot_param(param_seq, model, weight, bias, epoch, par_add=True, par_plot=Fal
         param_seq.weight.append(model.weights.item())
         param_seq.bias.append(model.bias.item())
 
-    if par_plot and epoch > 1:
+    if par_plot:
         plt.figure(figsize=(10, 5))
 
         plt.subplot(1, 2, 1)
-        plt.title("Weight")
         # Plot ideal Weight for line
         plt.hlines(
-            weight, 1, epoch, colors="b", linestyles="dashed", label="Ideal Weight"
+            weight,
+            1,
+            epochs,
+            colors="b",
+            linestyles="dashed",
+            label=f"Ideal Weight {weight}",
         )
 
         # Plot estimated Weight for line in current epoch
-        plt.plot(range(1, epoch + 1), param_seq.weight, c="b", label="Estimated Weight")
+        plt.plot(
+            range(1, epochs + 1),
+            param_seq.weight,
+            c="b",
+            label=f"Estimated Weight (end estimated weight {param_seq.weight[-1]:.4f}",
+        )
+
+        plt.title("Weight changed curves")
+        plt.xlabel("Epochs")
+        plt.ylabel("Weight")
 
         plt.legend()
 
         plt.subplot(1, 2, 2)
         plt.title("Bias")
         # Plot ideal Bias for line
-        plt.hlines(bias, 1, epoch, colors="r", linestyles="dashed", label="Ideal Bias")
+        plt.hlines(
+            bias,
+            1,
+            epochs,
+            colors="r",
+            linestyles="dashed",
+            label=f"Ideal Bias: {bias}",
+        )
 
         # Plot estimated Weight for line in current epoch
-        plt.plot(range(1, epoch + 1), param_seq.bias, c="r", label="Estimated Bias")
+        plt.plot(
+            range(1, epochs + 1),
+            param_seq.bias,
+            c="r",
+            label=f"Estimated Bias (end estimated bias {param_seq.bias[-1]:.4f}",
+        )
 
+        plt.title("Bias changed curves")
+        plt.xlabel("Epochs")
+        plt.ylabel("Bias")
         plt.legend()
 
     return param_seq
