@@ -12,6 +12,12 @@ def plot_preds(
     """
     Plots training data, test data and compares predictions.
     """
+
+    # to CPU
+    train_data, train_labels, test_data, test_labels = (
+        a.to("cpu") for a in (train_data, train_labels, test_data, test_labels)
+    )
+
     plt.figure(figsize=(7, 5))
 
     # Plot training data in blue
@@ -22,6 +28,9 @@ def plot_preds(
 
     # Plot prediction data in red
     if predictions is not None:
+        predictions = predictions.to("cpu")  # .numpy(force=True)
+        # if prediction not under `torch.inference_mode()`
+
         plt.scatter(
             test_data, predictions, c="r", s=s, marker="+", label="Predtion Data"
         )
