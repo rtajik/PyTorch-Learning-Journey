@@ -17,7 +17,7 @@ The course is organized into 12 chapters:
 | 01 | Introduction | Introduction |
 | 02 | Section 00 | [PyTorch Fundamentals](https://github.com/rtajik/PyTorch-Learning-Journey/blob/main/Zero2Master/00-1-PyTorch%20Fundamentals.ipynb) | [PyTorch Fundamentals Exercises](https://github.com/rtajik/PyTorch-Learning-Journey/blob/main/Zero2Master/00-Pytorch-Fundamentals-Exercises.ipynb) |
 | 03 | Section 01 | [PyTorch Workflow](https://github.com/rtajik/PyTorch-Learning-Journey/blob/main/Zero2Master/01-PyTorch%20Workflow.ipynb) | [PyTorch Workflow Exercises](https://github.com/rtajik/PyTorch-Learning-Journey/blob/main/Zero2Master/01-Pytorch-Workflow-Exercises.ipynb) |
-| 04 | Section 02 | PyTorch Neural Network Classification | PyTorch Neural Network Classification Exercises |
+| 04 | Section 02 | [PyTorch Neural Network Classification](https://github.com/rtajik/PyTorch-Learning-Journey/blob/main/Zero2Master/02-PyTorch%20Classification.ipynb) | PyTorch Neural Network Classification Exercises |
 | 05 | Section 03 | PyTorch Computer Vision | PyTorch Computer Vision Exercises |
 | 06 | Section 04 | PyTorch Custom Datasets | PyTorch Custom Datasets Exercises |
 | 07 | Section 05 | PyTorch Going Modular | PyTorch Going Modular Exercises |
