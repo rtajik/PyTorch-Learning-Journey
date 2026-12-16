@@ -1,4 +1,5 @@
 import matplotlib.pyplot as plt
+from sklearn.model_selection import train_test_split
 
 
 def plot_preds(
@@ -112,3 +113,19 @@ class Param:
 
     def __init__(self):
         self.weight, self.bias = [], []
+
+
+def data_split(X, y, test_size=0.2, data_val_request=True):
+    if data_val_request:
+        X_train, X_val_test, y_train, y_val_test = train_test_split(
+            X, y, test_size=test_size, random_state=42
+        )
+        X_val, X_test, y_val, y_test = train_test_split(
+            X_val_test, y_val_test, test_size=0.5, random_state=42
+        )
+        return X_train, X_val, X_test, y_train, y_val, y_test
+    else:
+        X_train, X_test, y_train, y_test = train_test_split(
+            X, y, test_size=0.2, random_state=42
+        )
+        return X_train, X_test, y_train, y_test
