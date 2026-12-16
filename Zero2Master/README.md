@@ -12,7 +12,7 @@ The course is an excellent learning resource, and I am using this opportunity to
 
 The course is organized into 12 chapters:
 
-| Chapter | Section | Topic | | Exercises |
+| Chapter | Section | Topic | Exercises |
 |:---:|:---:|---|---|
 | 01 | Introduction | Introduction |
 | 02 | Section 00 | [PyTorch Fundamentals](https://github.com/rtajik/PyTorch-Learning-Journey/blob/main/Zero2Master/00-1-PyTorch%20Fundamentals.ipynb) | [PyTorch Fundamentals Exercises](https://github.com/rtajik/PyTorch-Learning-Journey/blob/main/Zero2Master/00-Pytorch-Fundamentals-Exercises.ipynb) |
