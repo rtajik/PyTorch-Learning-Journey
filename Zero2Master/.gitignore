@@ -3,3 +3,5 @@ __pycache__
 abaconda_projects
 .venv/
 data/
+data.ipynb
+Roboflow datasets.ipynb
