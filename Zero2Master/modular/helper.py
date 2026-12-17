@@ -1,4 +1,5 @@
 import matplotlib.pyplot as plt
+import torch
 from sklearn.model_selection import train_test_split
 
 
@@ -15,8 +16,8 @@ def plot_preds(
     """
 
     # to CPU
-    train_data, train_labels, test_data, test_labels = (
-        a.to("cpu") for a in (train_data, train_labels, test_data, test_labels)
+    train_data, train_labels, test_data, test_labels = to_device(
+        train_data, train_labels, test_data, test_labels, "cpu"
     )
 
     plt.figure(figsize=(7, 5))
@@ -129,3 +130,39 @@ def data_split(X, y, test_size=0.2, data_val_request=True):
             X, y, test_size=0.2, random_state=42
         )
         return X_train, X_test, y_train, y_test
+
+
+def to_device(
+    train_data,
+    train_labels,
+    test_data,
+    test_labels,
+    device,
+    val_data=None,
+    val_labels=None,
+):
+    if val_data is not None:
+        train_data, train_labels, test_data, test_labels, val_data, val_labels = (
+            a.to(device)
+            for a in (
+                train_data,
+                train_labels,
+                test_data,
+                test_labels,
+                val_data,
+                val_labels,
+            )
+        )
+        return train_data, train_labels, test_data, test_labels, val_data, val_labels
+
+    else:
+        train_data, train_labels, test_data, test_labels = (
+            a.to(device) for a in (train_data, train_labels, test_data, test_labels)
+        )
+        return train_data, train_labels, test_data, test_labels
+
+
+def accuracy_fn(y_true, y_pred):
+    correct = torch.eq(y_true.squeeze(), y_pred.squeeze()).sum().item()
+    acc = (correct / len(y_pred)) * 100
+    return acc
