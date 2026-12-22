@@ -162,7 +162,7 @@ def to_device(
         return train_data, train_labels, test_data, test_labels
 
 
-def accuracy_fn(y_true, y_pred):
+def accuracy_fn(y_pred, y_true):
     correct = torch.eq(y_true.squeeze(), y_pred.squeeze()).sum().item()
     acc = (correct / len(y_pred)) * 100
     return acc
