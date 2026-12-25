@@ -1,6 +1,8 @@
 import matplotlib.pyplot as plt
+import numpy as np
 import torch
 from sklearn.model_selection import train_test_split
+from sklearn.preprocessing import label_binarize
 
 
 def plot_preds(
@@ -166,3 +168,44 @@ def accuracy_fn(y_pred, y_true):
     correct = torch.eq(y_true.squeeze(), y_pred.squeeze()).sum().item()
     acc = (correct / len(y_pred)) * 100
     return acc
+
+
+def precision_recall_cal(
+    y_true, y_logits, logits_bool=True, plot_curve=True
+):  # logits_bool for y_logits of y_score (y_pred_probs)
+    num_classes = np.unique(y_true)
+
+    if logits_bool:
+        if len(num_classes) > 2:
+            y_true = label_binarize(y_true, np.unique(y_true))  # One vs Rest
+            y_score = y_logits.softmax(dim=1)
+        else:
+            y_score = y_logits.sigmoid()
+    else:
+        y_score = y_logits
+
+    Precission = np.empty(y_true.shape)
+    Recall = np.empty(y_true.shape)
+    for i in range(num_classes):
+        thresholds = np.linspace(0.0, 1.0, len(y_true))
+        p = []
+        r = []
+        for threshold in thresholds:
+            y_pred = y_score[:, i] >= threshold
+            y_true_ = y_true[:, i]
+
+            TP = ((y_pred == 1) & (y_true_ == 1)).sum()
+            FP = ((y_pred == 1) & (y_true_ == 0)).sum()
+            FN = ((y_pred == 0) & (y_true_ == 1)).sum()
+
+            p.append(TP / (TP + FP))
+            r.append(TP / (TP + FN))
+
+        precision[] = np.array(p).reshape(-1)
+        recall = np.array(r).reshape(-1)
+
+        Precission = precision[~np.isnan(precision)]
+        Recall = recall[~np.isnan(precision)]
+        Thresholds = thresholds[~np.isnan(precision)]
+
+    return Precission, Recall, Thresholds
